@@ -1,0 +1,84 @@
+
+body {
+    background-image: url("img/sw_fondo.jpg");
+}
+p {
+    color: white;
+    font-family: 'Arial', sans-serif;
+    text-align: justify;
+    font-size: 20px;
+
+}
+
+.episodio4, .episodio5, .episodio6 {
+    padding: 10px;
+  border: 2px solid rgb(0, 0, 0);
+  text-align:center
+}
+
+
+h1 {
+    color: white;
+    text-align: center;
+    font-size: 40px;
+}
+
+h2 {
+    color: rgb(212, 192, 8);
+    font-size: 35px;
+}
+
+h3 {
+    color: white;
+    font-size: 30px;
+    text-align: center;
+}
+
+.top {
+    display: flex;
+    flex-direction: row;
+    justify-content:space-between;
+    align-items:flex-start;
+   margin: 50px 100px 15px 100px ;
+    padding: 10px;
+    border: 3px solid white;
+    
+}
+
+
+.middle {
+    border: 3px solid white;
+    margin: 200px;
+    margin-top: 15px;
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+.bottom{
+    border: 3px solid white;
+    margin: 100px;
+    margin-top: 1px;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    
+}
+
+#redes{
+    width: 500px;
+    height: auto;
+    display: flex;
+  
+}
+
+a{
+    color: rgb(183, 10, 218);
+    font-size: 20px;
+    text-decoration: none;
+    margin-bottom: 10px;
+}
+   
+
